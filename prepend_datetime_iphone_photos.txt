@@ -1,0 +1,1 @@
+Get-ChildItem . | Rename-Item -NewName { (Get-Date $_.CreationTime -Format "yyyymmdd-hhmm") + "_" + $_.Name }
